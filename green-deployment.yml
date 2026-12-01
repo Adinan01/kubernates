@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: green-deployment
+  namespace: bg-ns
+  labels:
+    app: apache
+
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: web
+      version: green
+
+  template:
+    metadata:
+      labels:
+        app: web
+        version: green
+
+    spec:
+      containers:
+        - name: apache
+          image: httpd:latest
+          ports:
+            - containerPort: 80
