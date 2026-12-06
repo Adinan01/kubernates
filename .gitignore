@@ -1,1 +1,14 @@
 .ssh/
+.cache/
+.config/
+.gnupg/
+.kube/
+.ssh/
+.aws/
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.viminfo
+.gitconfig
+*.swp
