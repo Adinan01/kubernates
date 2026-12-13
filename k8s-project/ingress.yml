@@ -3,6 +3,8 @@ kind: Ingress
 metadata:
   name: web-ingress
   namespace: web-task
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
 spec:
   ingressClassName: nginx
   rules:
